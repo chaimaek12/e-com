@@ -22,7 +22,7 @@
     
     height:20vh ;
     cursor: pointer;
-    
+
 }
 
 .body{ 
@@ -65,7 +65,10 @@
     border: solid,orange,10px ;
 }
 
- 
+ #menu{
+    display: none;
+ }
+.menu{display: none;}
             
 
 
@@ -112,7 +115,34 @@
 h5{
     padding: unset;
 }
+// .menuu{
+//     cursor: pointer;
+
+// }
+.menu{
+    display: block;
 }
+.linkssss{
+    position: fixed;
+    top: 0;
+    left:-70% ;
+    width: 70%;
+    background-color: white;
+    
+
+}
+.close{
+    cursor: pointer;
+
+}
+#menu:checked + .linkssss{
+    left :0;
+}
+
+
+
+}
+
 
 
 
