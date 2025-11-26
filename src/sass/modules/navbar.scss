@@ -1,0 +1,41 @@
+nav{
+  display: flex;
+  justify-content: space-around;
+}
+.leftpart{
+    //  display: flex;
+    // align-items: center;
+    // justify-content: center;
+   
+    // gap: 50px;
+    @include mydisplay(flex, center, center ,50px ) 
+}
+.rightpart{
+    // display: flex;
+    // align-items: center;
+    // justify-content: center;
+   
+    // gap: 50px;
+    @include mydisplay(flex, center, center ,50px ) 
+}
+.modifier{
+    border-radius: 50%;
+    width: 30px;
+}
+.menu{
+    display:none ;
+   
+}
+
+
+ @media (max-width: 472px){
+  .menu{
+ display:block ;
+ }
+ .leftpart a{
+    display: none;
+ }
+ .top img{
+    display: none;
+ }
+}

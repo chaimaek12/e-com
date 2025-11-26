@@ -1,0 +1,17 @@
+
+.phone{
+ display: none;
+
+}
+
+@media (max-width: 472px){
+.phone{
+  display: block;
+  object-fit: cover;
+ 
+}
+}
+@media (max-width: 472px){
+  
+ 
+}
